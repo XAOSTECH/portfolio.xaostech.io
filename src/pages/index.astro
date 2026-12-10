@@ -1,6 +1,15 @@
 ---
 import PortfolioCollection from '../components/PortfolioCollection.astro';
 import BaseLayout from '../layouts/BaseLayout.astro';
+import fossTools from '../../../shared/data/foss-tools.json';
+
+const fossToolProjects = fossTools.map((tool) => ({
+  title: tool.name,
+  description: tool.description,
+  tags: tool.tags,
+  href: `https://xaostech.io/tools/foss#${tool.slug}`,
+  status: 'stable' as const,
+}));
 
 const sections = [
   {
@@ -54,6 +63,7 @@ const sections = [
         href: 'https://edu.xaostech.io',
         status: 'beta' as const,
       },
+      ...fossToolProjects,
     ],
   },
   {
