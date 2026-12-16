@@ -1,10 +1,23 @@
 import { defineConfig } from 'astro/config';
 import react from '@astrojs/react';
 import cloudflare from '@astrojs/cloudflare';
+import { existsSync } from 'node:fs';
+import { fileURLToPath } from 'node:url';
+
+const repoShared = fileURLToPath(new URL('./shared', import.meta.url));
+const monorepoShared = fileURLToPath(new URL('../shared', import.meta.url));
+const sharedDirectory = existsSync(repoShared) ? repoShared : monorepoShared;
 
 export default defineConfig({
   integrations: [react()],
   output: 'server',
+  vite: {
+    resolve: {
+      alias: {
+        '@shared': sharedDirectory,
+      },
+    },
+  },
   adapter: cloudflare({
     sessionKVBindingName: 'SESSIONS_KV',
     prerenderEnvironment: 'node',

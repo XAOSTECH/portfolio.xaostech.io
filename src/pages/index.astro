@@ -1,7 +1,7 @@
 ---
 import PortfolioCollection from '../components/PortfolioCollection.astro';
 import BaseLayout from '../layouts/BaseLayout.astro';
-import fossTools from '../../../shared/data/foss-tools.json';
+import fossTools from '@shared/data/foss-tools.json';
 
 const fossToolProjects = fossTools.map((tool) => ({
   title: tool.name,
