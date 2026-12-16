@@ -6,8 +6,7 @@
     "postinstall": "astro telemetry disable",
     "dev": "astro dev",
     "build": "astro build",
-    "preview": "astro preview",
-    "deploy": "npm run build && wrangler pages deploy dist --env production"
+    "preview": "astro preview"
   },
   "dependencies": {
     "astro": "latest",
@@ -19,6 +18,7 @@
   },
   "devDependencies": {
     "typescript": "latest",
-    "wrangler": "latest"
+    "wrangler": "latest",
+    "cf": "latest"
   }
 }
