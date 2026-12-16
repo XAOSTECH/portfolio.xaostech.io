@@ -19,7 +19,7 @@ export default defineConfig({
     },
   },
   adapter: cloudflare({
-    sessionKVBindingName: 'SESSIONS_KV',
+    session: false,
     prerenderEnvironment: 'node',
     imageService: 'compile',
   }),
