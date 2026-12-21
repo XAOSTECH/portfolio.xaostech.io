@@ -1,0 +1,839 @@
+{
+  "metadata": {
+    "repository": "portfolio.xaostech.io",
+    "current_branch": "main",
+    "repo_url": "https://github.com/XAOSTECH/portfolio.xaostech.io",
+    "generated": "2026-12-21T04:13:49Z",
+    "max_commits": 500
+  },
+  "commits": [
+    {
+      "sha": "4ff6445af84ddcb821ac3c09b1b35a0fa5f797b5",
+      "short": "4ff6445",
+      "parents": "dc7ab5a65bb62f2b22db63c8abc35dd77afe4c2a",
+      "author": "xaos-bot",
+      "email": "262248812+xaos-bot@users.noreply.github.com",
+      "date": "2026-12-21T04:12:13Z",
+      "timestamp": 1797826333,
+      "subject": "chore: convert American spellings to British English",
+      "refs": "HEAD -> main, origin/main",
+      "position": {
+        "x": 600,
+        "y": 60,
+        "lane": 0,
+        "radius": 6,
+        "depth": 0,
+        "is_trunk": true,
+        "is_merge": false,
+        "is_fork": false
+      }
+    },
+    {
+      "sha": "17018c6f1a693b715803ab8f2a63ecadc80cee7b",
+      "short": "17018c6",
+      "parents": "5e6e79a22a9744be9e902b0eacffc6ba128d36bd",
+      "author": "xaos-bot",
+      "email": "262248812+xaos-bot@users.noreply.github.com",
+      "date": "2026-12-21T04:12:13Z",
+      "timestamp": 1797826333,
+      "subject": "chore: convert American spellings to British English",
+      "refs": "origin/anglicise/20261221-041213",
+      "position": {
+        "x": 720,
+        "y": 100,
+        "lane": 1,
+        "radius": 6,
+        "depth": 1,
+        "is_trunk": false,
+        "is_merge": false,
+        "is_fork": false
+      }
+    },
+    {
+      "sha": "2ad154c2aa5bba5bb7fbae84bb2163372940fbf1",
+      "short": "2ad154c",
+      "parents": "5e6e79a22a9744be9e902b0eacffc6ba128d36bd",
+      "author": "xaos-bot",
+      "email": "262248812+xaos-bot@users.noreply.github.com",
+      "date": "2026-12-21T03:58:02Z",
+      "timestamp": 1797825482,
+      "subject": "chore: humanise hard-wrapped comments and prose",
+      "refs": "origin/humanise/20261221-035802",
+      "position": {
+        "x": 480,
+        "y": 180,
+        "lane": -1,
+        "radius": 6,
+        "depth": 2,
+        "is_trunk": false,
+        "is_merge": false,
+        "is_fork": false
+      }
+    },
+    {
+      "sha": "dc7ab5a65bb62f2b22db63c8abc35dd77afe4c2a",
+      "short": "dc7ab5a",
+      "parents": "5e6e79a22a9744be9e902b0eacffc6ba128d36bd",
+      "author": "xaos-bot",
+      "email": "262248812+xaos-bot@users.noreply.github.com",
+      "date": "2026-12-21T03:58:02Z",
+      "timestamp": 1797825482,
+      "subject": "chore: humanise hard-wrapped comments and prose",
+      "refs": "",
+      "position": {
+        "x": 600,
+        "y": 260,
+        "lane": 0,
+        "radius": 6,
+        "depth": 3,
+        "is_trunk": true,
+        "is_merge": false,
+        "is_fork": false
+      }
+    },
+    {
+      "sha": "09ebf78619a671333f97bf3305ab9daf9792114e",
+      "short": "09ebf78",
+      "parents": "7b69399ad831f3b6cab05cf8fd5384d9f7bf422e",
+      "author": "xaos-bot",
+      "email": "262248812+xaos-bot@users.noreply.github.com",
+      "date": "2026-12-21T03:52:54Z",
+      "timestamp": 1797825174,
+      "subject": "chore(workflows): update source-resolved action dependencies",
+      "refs": "origin/chore/update-actions-20261221-035254",
+      "position": {
+        "x": 840,
+        "y": 300,
+        "lane": 2,
+        "radius": 6,
+        "depth": 4,
+        "is_trunk": false,
+        "is_merge": false,
+        "is_fork": false
+      }
+    },
+    {
+      "sha": "5e6e79a22a9744be9e902b0eacffc6ba128d36bd",
+      "short": "5e6e79a",
+      "parents": "7b69399ad831f3b6cab05cf8fd5384d9f7bf422e",
+      "author": "xaos-bot",
+      "email": "262248812+xaos-bot@users.noreply.github.com",
+      "date": "2026-12-21T03:52:54Z",
+      "timestamp": 1797825174,
+      "subject": "chore(workflows): update source-resolved action dependencies",
+      "refs": "",
+      "position": {
+        "x": 600,
+        "y": 380,
+        "lane": 0,
+        "radius": 9,
+        "depth": 5,
+        "is_trunk": true,
+        "is_merge": false,
+        "is_fork": true
+      }
+    },
+    {
+      "sha": "7b69399ad831f3b6cab05cf8fd5384d9f7bf422e",
+      "short": "7b69399",
+      "parents": "4884756fd6e5d763117a02a6a525e6064f841087",
+      "author": "xaoscience",
+      "email": "69734795+xaoscience@users.noreply.github.com",
+      "date": "2026-12-16T11:30:02Z",
+      "timestamp": 1797420602,
+      "subject": "fix(cloudflare): dissolve session binding",
+      "refs": "",
+      "position": {
+        "x": 600,
+        "y": 420,
+        "lane": 0,
+        "radius": 9,
+        "depth": 6,
+        "is_trunk": true,
+        "is_merge": false,
+        "is_fork": true
+      }
+    },
+    {
+      "sha": "4884756fd6e5d763117a02a6a525e6064f841087",
+      "short": "4884756",
+      "parents": "8936c6604806c280c1710e2a5089084581279f39",
+      "author": "xaoscience",
+      "email": "69734795+xaoscience@users.noreply.github.com",
+      "date": "2026-12-16T11:20:53Z",
+      "timestamp": 1797420053,
+      "subject": "fix(cloudflare): bind portfolio sessions and FOSS first",
+      "refs": "",
+      "position": {
+        "x": 600,
+        "y": 460,
+        "lane": 0,
+        "radius": 6,
+        "depth": 7,
+        "is_trunk": true,
+        "is_merge": false,
+        "is_fork": false
+      }
+    },
+    {
+      "sha": "8936c6604806c280c1710e2a5089084581279f39",
+      "short": "8936c66",
+      "parents": "54afeb3f8e8171a27ef782e0cdddd3ca39c6985d",
+      "author": "xaoscience",
+      "email": "69734795+xaoscience@users.noreply.github.com",
+      "date": "2026-12-16T11:01:45Z",
+      "timestamp": 1797418905,
+      "subject": "fix(cloudflare): resolve portfolio shared catalogue",
+      "refs": "",
+      "position": {
+        "x": 600,
+        "y": 500,
+        "lane": 0,
+        "radius": 6,
+        "depth": 8,
+        "is_trunk": true,
+        "is_merge": false,
+        "is_fork": false
+      }
+    },
+    {
+      "sha": "54afeb3f8e8171a27ef782e0cdddd3ca39c6985d",
+      "short": "54afeb3",
+      "parents": "3e59b04880548c51f18dd680dc61869d9e887bd1",
+      "author": "xaoscience",
+      "email": "69734795+xaoscience@users.noreply.github.com",
+      "date": "2026-12-16T10:38:06Z",
+      "timestamp": 1797417486,
+      "subject": "feat(cloudflare): migrate portfolio worker config",
+      "refs": "",
+      "position": {
+        "x": 600,
+        "y": 540,
+        "lane": 0,
+        "radius": 6,
+        "depth": 9,
+        "is_trunk": true,
+        "is_merge": false,
+        "is_fork": false
+      }
+    },
+    {
+      "sha": "d3c2b6bf3800f2a0b91541cd0178004225c72d0e",
+      "short": "d3c2b6b",
+      "parents": "a5a70078fc0fe24268031a606630578f6256b878",
+      "author": "xaos-bot",
+      "email": "262248812+xaos-bot@users.noreply.github.com",
+      "date": "2026-12-15T22:54:04Z",
+      "timestamp": 1797375244,
+      "subject": "chore: humanise hard-wrapped comments and prose chore: humanise hard-wrapped comments and prose",
+      "refs": "origin/humanise/20261215-225404",
+      "position": {
+        "x": 360,
+        "y": 580,
+        "lane": -2,
+        "radius": 6,
+        "depth": 10,
+        "is_trunk": false,
+        "is_merge": false,
+        "is_fork": false
+      }
+    },
+    {
+      "sha": "a5a70078fc0fe24268031a606630578f6256b878",
+      "short": "a5a7007",
+      "parents": "39f93f00293356b7c1278bbb1cb4cbfa236b56a7",
+      "author": "xaoscience",
+      "email": "69734795+xaoscience@users.noreply.github.com",
+      "date": "2026-12-14T13:34:44+01:00",
+      "timestamp": 1797251684,
+      "subject": "chore(dc-init): load workflows,actions,docs",
+      "refs": "",
+      "position": {
+        "x": 960,
+        "y": 660,
+        "lane": 3,
+        "radius": 6,
+        "depth": 11,
+        "is_trunk": false,
+        "is_merge": false,
+        "is_fork": false
+      }
+    },
+    {
+      "sha": "3e59b04880548c51f18dd680dc61869d9e887bd1",
+      "short": "3e59b04",
+      "parents": "39f93f00293356b7c1278bbb1cb4cbfa236b56a7",
+      "author": "xaoscience",
+      "email": "69734795+xaoscience@users.noreply.github.com",
+      "date": "2026-12-14T13:34:44+01:00",
+      "timestamp": 1797251684,
+      "subject": "chore(dc-init): load workflows,actions,docs",
+      "refs": "",
+      "position": {
+        "x": 600,
+        "y": 740,
+        "lane": 0,
+        "radius": 6,
+        "depth": 12,
+        "is_trunk": true,
+        "is_merge": false,
+        "is_fork": false
+      }
+    },
+    {
+      "sha": "2c5f05f6ccd3faf9939ce9db75ce9c3db0f9d529",
+      "short": "2c5f05f",
+      "parents": "4fc068bff9a41c813fdc885e60e166bd5ab261d1",
+      "author": "xaos-bot",
+      "email": "262248812+xaos-bot@users.noreply.github.com",
+      "date": "2026-12-14T12:23:47Z",
+      "timestamp": 1797251027,
+      "subject": "chore: humanise hard-wrapped comments and prose chore: humanise hard-wrapped comments and prose",
+      "refs": "origin/humanise/20261214-122347",
+      "position": {
+        "x": 240,
+        "y": 780,
+        "lane": -3,
+        "radius": 6,
+        "depth": 13,
+        "is_trunk": false,
+        "is_merge": false,
+        "is_fork": false
+      }
+    },
+    {
+      "sha": "39f93f00293356b7c1278bbb1cb4cbfa236b56a7",
+      "short": "39f93f0",
+      "parents": "4fc068bff9a41c813fdc885e60e166bd5ab261d1",
+      "author": "xaos-bot",
+      "email": "262248812+xaos-bot@users.noreply.github.com",
+      "date": "2026-12-14T12:23:47Z",
+      "timestamp": 1797251027,
+      "subject": "chore: humanise hard-wrapped comments and prose chore: humanise hard-wrapped comments and prose",
+      "refs": "",
+      "position": {
+        "x": 600,
+        "y": 860,
+        "lane": 0,
+        "radius": 9,
+        "depth": 14,
+        "is_trunk": true,
+        "is_merge": false,
+        "is_fork": true
+      }
+    },
+    {
+      "sha": "4fc068bff9a41c813fdc885e60e166bd5ab261d1",
+      "short": "4fc068b",
+      "parents": "5101b1d5264ff227180b427629d2730838071b66",
+      "author": "xaoscience",
+      "email": "69734795+xaoscience@users.noreply.github.com",
+      "date": "2026-12-10T11:58:56+01:00",
+      "timestamp": 1796900336,
+      "subject": "chore(dc-init): load workflows,actions,docs",
+      "refs": "",
+      "position": {
+        "x": 600,
+        "y": 900,
+        "lane": 0,
+        "radius": 9,
+        "depth": 15,
+        "is_trunk": true,
+        "is_merge": false,
+        "is_fork": true
+      }
+    },
+    {
+      "sha": "5101b1d5264ff227180b427629d2730838071b66",
+      "short": "5101b1d",
+      "parents": "13a9c31962e2ef4a0bcdb312c95e8b34c6b9e5f4",
+      "author": "xaoscience",
+      "email": "69734795+xaoscience@users.noreply.github.com",
+      "date": "2026-12-10T10:28:00Z",
+      "timestamp": 1796898480,
+      "subject": "feat(portfolio): link FOSS tools catalogue",
+      "refs": "",
+      "position": {
+        "x": 600,
+        "y": 940,
+        "lane": 0,
+        "radius": 6,
+        "depth": 16,
+        "is_trunk": true,
+        "is_merge": false,
+        "is_fork": false
+      }
+    },
+    {
+      "sha": "13a9c31962e2ef4a0bcdb312c95e8b34c6b9e5f4",
+      "short": "13a9c31",
+      "parents": "af16b5ed0a8192f4db9171fc3e35538d9542306f",
+      "author": "xaoscience",
+      "email": "69734795+xaoscience@users.noreply.github.com",
+      "date": "2026-10-14T00:03:33+02:00",
+      "timestamp": 1791929013,
+      "subject": "chore(dc-init): update workflows,actions",
+      "refs": "",
+      "position": {
+        "x": 600,
+        "y": 980,
+        "lane": 0,
+        "radius": 6,
+        "depth": 17,
+        "is_trunk": true,
+        "is_merge": false,
+        "is_fork": false
+      }
+    },
+    {
+      "sha": "af16b5ed0a8192f4db9171fc3e35538d9542306f",
+      "short": "af16b5e",
+      "parents": "202d324b70dda2a120671ba4b79f16e026a75443",
+      "author": "xaoscience",
+      "email": "69734795+xaoscience@users.noreply.github.com",
+      "date": "2026-04-23T21:25:22Z",
+      "timestamp": 1776979522,
+      "subject": "fix(wrangler): main = '@astrojs/cloudflare/entrypoints/server' so @cloudflare/vite-plugin's pre-build maybeResolveMain check passes (matches account.xaostech.io)",
+      "refs": "",
+      "position": {
+        "x": 600,
+        "y": 1020,
+        "lane": 0,
+        "radius": 6,
+        "depth": 18,
+        "is_trunk": true,
+        "is_merge": false,
+        "is_fork": false
+      }
+    },
+    {
+      "sha": "202d324b70dda2a120671ba4b79f16e026a75443",
+      "short": "202d324",
+      "parents": "bc394e39a75133f9e66346682b0acbcaad41ef09",
+      "author": "xaoscience",
+      "email": "69734795+xaoscience@users.noreply.github.com",
+      "date": "2026-04-23T20:58:28Z",
+      "timestamp": 1776977908,
+      "subject": "fix(astro): pin imageService:'compile' + sessionKVBindingName + prerenderEnvironment to match account; avoids @cloudflare/vite-plugin pre-build main check on 13.2",
+      "refs": "",
+      "position": {
+        "x": 600,
+        "y": 1060,
+        "lane": 0,
+        "radius": 6,
+        "depth": 19,
+        "is_trunk": true,
+        "is_merge": false,
+        "is_fork": false
+      }
+    },
+    {
+      "sha": "bc394e39a75133f9e66346682b0acbcaad41ef09",
+      "short": "bc394e3",
+      "parents": "6405eb2d1a913cce32280a6f5193c15d3248434c",
+      "author": "xaoscience",
+      "email": "69734795+xaoscience@users.noreply.github.com",
+      "date": "2026-04-22T02:31:27Z",
+      "timestamp": 1776825087,
+      "subject": "fix(middleware): use applySecurityHeaders helper (handles immutable Response)",
+      "refs": "",
+      "position": {
+        "x": 600,
+        "y": 1100,
+        "lane": 0,
+        "radius": 6,
+        "depth": 20,
+        "is_trunk": true,
+        "is_merge": false,
+        "is_fork": false
+      }
+    },
+    {
+      "sha": "6405eb2d1a913cce32280a6f5193c15d3248434c",
+      "short": "6405eb2",
+      "parents": "d214f6aee266ac34393fd3cf0f808c6759cc7e86",
+      "author": "xaoscience",
+      "email": "69734795+xaoscience@users.noreply.github.com",
+      "date": "2026-04-22T01:40:07Z",
+      "timestamp": 1776822007,
+      "subject": "csp: revert Astro security.csp; emit CSP from middleware (rationale in shared/types/security.ts)",
+      "refs": "",
+      "position": {
+        "x": 600,
+        "y": 1140,
+        "lane": 0,
+        "radius": 6,
+        "depth": 21,
+        "is_trunk": true,
+        "is_merge": false,
+        "is_fork": false
+      }
+    },
+    {
+      "sha": "d214f6aee266ac34393fd3cf0f808c6759cc7e86",
+      "short": "d214f6a",
+      "parents": "c6446345aaa8931963896f8d57aeeef0bab596a0",
+      "author": "xaoscience",
+      "email": "69734795+xaoscience@users.noreply.github.com",
+      "date": "2026-04-22T01:04:17Z",
+      "timestamp": 1776819857,
+      "subject": "csp: enable Astro security.csp; middleware skips manual CSP",
+      "refs": "",
+      "position": {
+        "x": 600,
+        "y": 1180,
+        "lane": 0,
+        "radius": 6,
+        "depth": 22,
+        "is_trunk": true,
+        "is_merge": false,
+        "is_fork": false
+      }
+    },
+    {
+      "sha": "c6446345aaa8931963896f8d57aeeef0bab596a0",
+      "short": "c644634",
+      "parents": "10ad40ee6ca3c30958ba41135a8291cd7effaf87",
+      "author": "xaoscience",
+      "email": "69734795+xaoscience@users.noreply.github.com",
+      "date": "2026-04-19T17:47:04Z",
+      "timestamp": 1776620824,
+      "subject": "fix(wrangler): point main to dist/server/entry.mjs and assets to dist/client",
+      "refs": "",
+      "position": {
+        "x": 600,
+        "y": 1220,
+        "lane": 0,
+        "radius": 6,
+        "depth": 23,
+        "is_trunk": true,
+        "is_merge": false,
+        "is_fork": false
+      }
+    },
+    {
+      "sha": "10ad40ee6ca3c30958ba41135a8291cd7effaf87",
+      "short": "10ad40e",
+      "parents": "1f09ad0f426d31719e5f19189ffabd6b1cead281",
+      "author": "xaoscience",
+      "email": "69734795+xaoscience@users.noreply.github.com",
+      "date": "2026-04-19T17:39:43Z",
+      "timestamp": 1776620383,
+      "subject": "fix(wrangler): drop top-level main; vite plugin pre-validates it before astro build emits dist/",
+      "refs": "",
+      "position": {
+        "x": 600,
+        "y": 1260,
+        "lane": 0,
+        "radius": 6,
+        "depth": 24,
+        "is_trunk": true,
+        "is_merge": false,
+        "is_fork": false
+      }
+    },
+    {
+      "sha": "1f09ad0f426d31719e5f19189ffabd6b1cead281",
+      "short": "1f09ad0",
+      "parents": "7b37d4a7eafd6b2866272b81e04cc7ba0d4769a8",
+      "author": "xaoscience",
+      "email": "69734795+xaoscience@users.noreply.github.com",
+      "date": "2026-04-19T17:12:23Z",
+      "timestamp": 1776618743,
+      "subject": "fix(wrangler): add main pointing to Astro CF adapter worker output",
+      "refs": "",
+      "position": {
+        "x": 600,
+        "y": 1300,
+        "lane": 0,
+        "radius": 6,
+        "depth": 25,
+        "is_trunk": true,
+        "is_merge": false,
+        "is_fork": false
+      }
+    },
+    {
+      "sha": "7b37d4a7eafd6b2866272b81e04cc7ba0d4769a8",
+      "short": "7b37d4a",
+      "parents": "faa4cff74df4e1026f7cc682215978fe9a6fe762",
+      "author": "xaoscience",
+      "email": "69734795+xaoscience@users.noreply.github.com",
+      "date": "2026-04-01T22:11:42Z",
+      "timestamp": 1775081502,
+      "subject": "fix: use getSecurityHeaders + direct mutation in middleware",
+      "refs": "",
+      "position": {
+        "x": 600,
+        "y": 1340,
+        "lane": 0,
+        "radius": 6,
+        "depth": 26,
+        "is_trunk": true,
+        "is_merge": false,
+        "is_fork": false
+      }
+    },
+    {
+      "sha": "faa4cff74df4e1026f7cc682215978fe9a6fe762",
+      "short": "faa4cff",
+      "parents": "797d55648314f5a601041b72d0e31dcff4c5bdc8",
+      "author": "xaoscience",
+      "email": "69734795+xaoscience@users.noreply.github.com",
+      "date": "2026-04-01T19:50:54Z",
+      "timestamp": 1775073054,
+      "subject": "fix: revert output to server (static breaks injected dynamic routes)",
+      "refs": "",
+      "position": {
+        "x": 600,
+        "y": 1380,
+        "lane": 0,
+        "radius": 6,
+        "depth": 27,
+        "is_trunk": true,
+        "is_merge": false,
+        "is_fork": false
+      }
+    },
+    {
+      "sha": "797d55648314f5a601041b72d0e31dcff4c5bdc8",
+      "short": "797d556",
+      "parents": "161331c9dc16b8b78141b8b2b32e840b6289a5ae",
+      "author": "xaoscience",
+      "email": "69734795+xaoscience@users.noreply.github.com",
+      "date": "2026-04-01T18:52:49Z",
+      "timestamp": 1775069569,
+      "subject": "fix: remove main field from wrangler.toml for @astrojs/cloudflare@13 compat",
+      "refs": "",
+      "position": {
+        "x": 600,
+        "y": 1420,
+        "lane": 0,
+        "radius": 6,
+        "depth": 28,
+        "is_trunk": true,
+        "is_merge": false,
+        "is_fork": false
+      }
+    },
+    {
+      "sha": "161331c9dc16b8b78141b8b2b32e840b6289a5ae",
+      "short": "161331c",
+      "parents": "ab94b1a7210e38ea0400766482d3b7b144fbcd04",
+      "author": "xaoscience",
+      "email": "69734795+xaoscience@users.noreply.github.com",
+      "date": "2026-04-01T18:08:24Z",
+      "timestamp": 1775066904,
+      "subject": "feat: rebuild portfolio with sectioned layout (Art, FOSS, Infrastructure, Content)",
+      "refs": "",
+      "position": {
+        "x": 600,
+        "y": 1460,
+        "lane": 0,
+        "radius": 6,
+        "depth": 29,
+        "is_trunk": true,
+        "is_merge": false,
+        "is_fork": false
+      }
+    },
+    {
+      "sha": "ab94b1a7210e38ea0400766482d3b7b144fbcd04",
+      "short": "ab94b1a",
+      "parents": "2fa1d35de0876642f3930a6f68d05063b9437c75",
+      "author": "xaoscience",
+      "email": "69734795+xaoscience@users.noreply.github.com",
+      "date": "2026-03-31T20:40:49Z",
+      "timestamp": 1774989649,
+      "subject": "feat: switch to static output mode (no SSR required)",
+      "refs": "",
+      "position": {
+        "x": 600,
+        "y": 1500,
+        "lane": 0,
+        "radius": 6,
+        "depth": 30,
+        "is_trunk": true,
+        "is_merge": false,
+        "is_fork": false
+      }
+    },
+    {
+      "sha": "2fa1d35de0876642f3930a6f68d05063b9437c75",
+      "short": "2fa1d35",
+      "parents": "5da541b6f331692328cf361d79cdb4218a1cfb84",
+      "author": "xaoscience",
+      "email": "69734795+xaoscience@users.noreply.github.com",
+      "date": "2026-03-31T20:36:15Z",
+      "timestamp": 1774989375,
+      "subject": "fix: add missing wrangler devDependency",
+      "refs": "",
+      "position": {
+        "x": 600,
+        "y": 1540,
+        "lane": 0,
+        "radius": 6,
+        "depth": 31,
+        "is_trunk": true,
+        "is_merge": false,
+        "is_fork": false
+      }
+    },
+    {
+      "sha": "5da541b6f331692328cf361d79cdb4218a1cfb84",
+      "short": "5da541b",
+      "parents": "f65d06b9a4a303ec8fcfdb2dc26f71a6213a5769",
+      "author": "xaoscience",
+      "email": "69734795+xaoscience@users.noreply.github.com",
+      "date": "2026-03-31T20:33:59Z",
+      "timestamp": 1774989239,
+      "subject": "fix: extract CSP relaxation to shared/types/csp.ts, remove per-request console.warn",
+      "refs": "",
+      "position": {
+        "x": 600,
+        "y": 1580,
+        "lane": 0,
+        "radius": 6,
+        "depth": 32,
+        "is_trunk": true,
+        "is_merge": false,
+        "is_fork": false
+      }
+    },
+    {
+      "sha": "f65d06b9a4a303ec8fcfdb2dc26f71a6213a5769",
+      "short": "f65d06b",
+      "parents": "715b82e399d8271c8f0823e7d3ecae430d5a44b2",
+      "author": "xaoscience",
+      "email": "69734795+xaoscience@users.noreply.github.com",
+      "date": "2026-03-31T19:58:27Z",
+      "timestamp": 1774987107,
+      "subject": "chore: consolidate workflows into monorepo",
+      "refs": "",
+      "position": {
+        "x": 600,
+        "y": 1620,
+        "lane": 0,
+        "radius": 6,
+        "depth": 33,
+        "is_trunk": true,
+        "is_merge": false,
+        "is_fork": false
+      }
+    },
+    {
+      "sha": "715b82e399d8271c8f0823e7d3ecae430d5a44b2",
+      "short": "715b82e",
+      "parents": "568e1fb6e55bbb7abfd09b0f3ae4acc8b136c407",
+      "author": "xaoscience",
+      "email": "69734795+xaoscience@users.noreply.github.com",
+      "date": "2026-01-27T01:21:39Z",
+      "timestamp": 1769476899,
+      "subject": "Add .assetsignore for Astro worker",
+      "refs": "",
+      "position": {
+        "x": 600,
+        "y": 1660,
+        "lane": 0,
+        "radius": 6,
+        "depth": 34,
+        "is_trunk": true,
+        "is_merge": false,
+        "is_fork": false
+      }
+    },
+    {
+      "sha": "568e1fb6e55bbb7abfd09b0f3ae4acc8b136c407",
+      "short": "568e1fb",
+      "parents": "866b5b979b251b830e8a1430a141a335475ab247",
+      "author": "xaoscience",
+      "email": "69734795+xaoscience@users.noreply.github.com",
+      "date": "2026-01-25T16:52:46Z",
+      "timestamp": 1769359966,
+      "subject": "chore: update dependencies to fix security vulnerabilities",
+      "refs": "",
+      "position": {
+        "x": 600,
+        "y": 1700,
+        "lane": 0,
+        "radius": 6,
+        "depth": 35,
+        "is_trunk": true,
+        "is_merge": false,
+        "is_fork": false
+      }
+    },
+    {
+      "sha": "866b5b979b251b830e8a1430a141a335475ab247",
+      "short": "866b5b9",
+      "parents": "1e78a04ba72e9dd747ddd819210511011f5adaa2",
+      "author": "xaoscience",
+      "email": "69734795+xaoscience@users.noreply.github.com",
+      "date": "2026-01-02T19:17:22+01:00",
+      "timestamp": 1767377842,
+      "subject": "Third Wave: R2 image integration, animated menu with particle effects, and worker navigation links",
+      "refs": "",
+      "position": {
+        "x": 600,
+        "y": 1740,
+        "lane": 0,
+        "radius": 6,
+        "depth": 36,
+        "is_trunk": true,
+        "is_merge": false,
+        "is_fork": false
+      }
+    },
+    {
+      "sha": "1e78a04ba72e9dd747ddd819210511011f5adaa2",
+      "short": "1e78a04",
+      "parents": "fb8223858d3fa537deff00a01e24038c440d8380",
+      "author": "xaoscience",
+      "email": "69734795+xaoscience@users.noreply.github.com",
+      "date": "2026-01-01T16:19:33+01:00",
+      "timestamp": 1767280773,
+      "subject": "Second Push",
+      "refs": "",
+      "position": {
+        "x": 600,
+        "y": 1780,
+        "lane": 0,
+        "radius": 6,
+        "depth": 37,
+        "is_trunk": true,
+        "is_merge": false,
+        "is_fork": false
+      }
+    },
+    {
+      "sha": "fb8223858d3fa537deff00a01e24038c440d8380",
+      "short": "fb82238",
+      "parents": "",
+      "author": "xaoscience",
+      "email": "69734795+xaoscience@users.noreply.github.com",
+      "date": "2025-12-31T22:16:29Z",
+      "timestamp": 1767219389,
+      "subject": "Initial commit",
+      "refs": "",
+      "position": {
+        "x": 600,
+        "y": 1820,
+        "lane": 0,
+        "radius": 6,
+        "depth": 38,
+        "is_trunk": true,
+        "is_merge": false,
+        "is_fork": false
+      }
+    }
+  ],
+  "branches": [
+    {
+      "name": "4ff6445af84ddcb821ac3c09b1b35a0fa5f797b5 chore: convert American spellings to British English",
+      "sha": "*",
+      "current": false,
+      "merged": false
+    }
+  ],
+  "tags": []
+}
